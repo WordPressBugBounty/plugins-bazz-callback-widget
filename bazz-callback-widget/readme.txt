@@ -3,8 +3,8 @@ Contributors: glomberg
 Donate link: https://www.paypal.me/bazzcallback
 Tags: callback widget, call back, request callback, lead generation, contact form
 Requires at least: 3.0.1
-Tested up to: 7.0
-Stable tag: 4.0
+Tested up to: 7.2
+Stable tag: 4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ Looking for a simple callback widget for your WordPress site? Bazz CallBack allo
 You receive the details instantly by email. No complex setup – just install and activate.
 Perfect for service businesses, landing pages, and small websites that need a lightweight call back form.
 
-Messengers support for collect leads has been implemented - firstly for Telegram (beta testing feature).
+Messengers support for collect leads has been implemented - firstly for Telegram. Just get API key during the plugin settings and receive the ability to get leads directly to your messenger.
 
 Features:
 * RTL ready
@@ -69,6 +69,9 @@ document.addEventListener( 'bazzSuccessSubmit', function( event ) {
 2. Configuration here
 
 == Changelog ==
+
+= 4.1 - Dec 04, 2026 =
+* Fix. Some typo fixed.
 
 = 4.0 - July 08, 2026 =
 * New. Telegram messenger integration testing.

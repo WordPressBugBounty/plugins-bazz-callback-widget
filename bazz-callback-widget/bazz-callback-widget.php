@@ -6,12 +6,12 @@ Text Domain: bazz-callback-widget
 Domain Path: /languages
 Description: This plugin makes a simple widget for callback on your website.
 Author: Viktor Ievlev
-Version: 4.0
+Version: 4.1
 Author URI: https://viktor-web.ru
 License: GPLv2
 */
 /*
-    Copyright 2016  Viktor Ievlev  (email: bazz@bk.ru)
+    Copyright since 2016  Viktor Ievlev  (email: bazz@bk.ru)
 
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -510,7 +510,6 @@ function bazz_update_options($old_value, $new_value) {
     }
 }
 
-// В functions.php или в основном файле плагина
 add_action('bazz_pre_send_email', 'bazz_send_telegram_lead');
 
 function bazz_send_telegram_lead() {
@@ -553,16 +552,13 @@ function bazz_get_connect_url() {
 }
 
 function bazz_generate_site_id() {
-    // Собираем уникальные и доступные данные для генерации ID
     $siteUrl = get_site_url();
     $siteName = get_bloginfo('name');
     $adminEmail = get_option('admin_email');
     $secretKey = '';
 
-    // Формируем уникальный идентификатор сайта
     $siteData = $siteUrl . '|' . $siteName . '|' . $adminEmail;
     $siteHash = hash_hmac('sha256', $siteData, $secretKey);
 
-    // Берем первые 16 символов для краткости (можно и полный хеш)
     return substr($siteHash, 0, 16);
 }
